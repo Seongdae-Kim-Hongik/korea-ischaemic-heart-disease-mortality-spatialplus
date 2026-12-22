@@ -1,0 +1,24 @@
+{
+  "study_id": "korea-ihd-mortality-spatialplus-2011-2024",
+  "outcome": "Registered ischaemic heart disease deaths (ICD-10 I20-I25) across 229 Korean districts (2011-2024)",
+  "analytic_rows": 3200,
+  "years": "2011-2024",
+  "family": "nbinomial",
+  "covariates": [
+    "urban_population_share",
+    "physicians_per_1000",
+    "sex_ratio",
+    "fiscal_autonomy",
+    "pop80_share",
+    "general_recipient_rate",
+    "university_graduate_share",
+    "smoking_rate",
+    "high_risk_drinking",
+    "obesity_rate",
+    "walking_rate",
+    "public_sport_fac_per100k",
+    "diabetes_suspected_share"
+  ],
+  "negative_control": "hit_and_run_rate",
+  "inla_threads": "1:1"
+}
